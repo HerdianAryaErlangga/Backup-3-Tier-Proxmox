@@ -1,0 +1,3 @@
+rclone.conf
+*.tar.zst
+*.log
