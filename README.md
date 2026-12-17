@@ -474,7 +474,3 @@ rclone.conf
 - [Dokumentasi Proxmox VE – Backup and Restore](https://pve.proxmox.com/wiki/Backup_and_Restore)
 - [Dokumentasi Rclone – Google Drive](https://rclone.org/drive/)
 - [Rclone Sync](https://rclone.org/commands/rclone_sync/)
-
----
-
-⭐ Jika tutorial ini membantu, jangan lupa beri **star** pada repository ini!
